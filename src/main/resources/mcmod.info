@@ -1,0 +1,11 @@
+[
+  {
+    "modid": "chatcopy",
+    "name": "Chat Copy",
+    "description": "Копирование чата Minecraft 1.7.10: зажми ЛКМ и выдели строки чата — текст уйдёт в буфер обмена. Только клиент.",
+    "version": "1.0.0",
+    "mcversion": "1.7.10",
+    "authorList": ["You"],
+    "useDependencyInformation": false
+  }
+]

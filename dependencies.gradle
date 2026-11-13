@@ -1,0 +1,11 @@
+/*
+ * Add your dependencies here. Supported configurations:
+ *  - api("group:name:version:classifier"): if you use the types from this dependency in the public API of this mod
+ *  - implementation("g:n:v:c"): internal implementation details, not visible via the public API
+ *  - compileOnly("g:n:v:c"): compiletime only
+ *  - runtimeOnlyNonPublishable("g:n:v:c"): runtime-only for runClient/runServer
+ *
+ * For more details, see https://docs.gradle.org/8.0.1/userguide/java_library_plugin.html#sec:java_library_configurations_graph
+ */
+dependencies {
+}
