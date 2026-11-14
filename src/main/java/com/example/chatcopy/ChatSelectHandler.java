@@ -24,8 +24,11 @@ import cpw.mods.fml.common.gameevent.TickEvent;
  * (2, scaledHeight - 28), высота строки 9 * chatScale, список ВСЕХ строк — field_146253_i
  * (открыт через access transformer), индекс 0 = самая свежая (нижняя) строка,
  * видимые строки = field_146253_i[scroll .. scroll + видимых - 1].
+ *
+ * ВАЖНО: класс обязан быть public — FML генерирует ASMEventHandler-обёртку в своём
+ * пакете, и package-private класс для неё недоступен (IllegalAccessError при краше).
  */
-final class ChatSelectHandler {
+public final class ChatSelectHandler {
 
     private static final int LINE_HEIGHT = 9;
     /** Цвет подсветки выделения (полупрозрачный синий). */
