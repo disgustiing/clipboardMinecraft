@@ -1,5 +1,7 @@
 # Chat Copy (clipboardMinecraft)
 
+[English version](README.en.md)
+
 Клиентский мод для Minecraft **1.7.10**. Копирует чат в буфер обмена Windows выделением мышью, как в обычных приложениях.
 
 ## Как пользоваться
